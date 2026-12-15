@@ -1,7 +1,7 @@
 import { network, artifacts } from "hardhat";
 import { writeFileSync, existsSync } from "node:fs";
 import { formatEther, keccak256, type Hex } from "viem";
-const { viem, networkName } = await network.create();
+const { viem, networkName, provider } = await network.create();
 const client = await viem.getPublicClient();
 const chain = await client.getChainId();
 if (!(
@@ -53,3 +53,7 @@ const result = {
 };
 writeFileSync(file, JSON.stringify(result, null, 2) + "\n");
 console.log(result);
+
+// 无交易时也定期出块，让本地过期退款可用。
+if (chain === 31337)
+  await provider.request({ method: "evm_setIntervalMining", params: [4000] });

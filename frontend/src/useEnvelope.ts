@@ -57,6 +57,12 @@ export function useEnvelope(chain: Chain, open: () => void) {
     let hash: Hash | undefined;
     let confirmed = false;
     try {
+      // 表单传入有效秒数。以最新区块为基准，兼容本地链快进。
+      if (action.functionName === "createRedEnvelope") {
+        const [count, equal, duration] = action.args;
+        const { timestamp } = await client.getBlock();
+        action = { ...action, args: [count, equal, timestamp + duration] };
+      }
       const params = { ...contract, ...action, account, chainId: chain };
       switch (params.functionName) {
         case "createRedEnvelope":

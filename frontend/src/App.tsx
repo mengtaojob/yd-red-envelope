@@ -97,7 +97,11 @@ export default function App() {
       </header>
       <main>
         <Content
-          key={[page, raw, chain, address, chainId].join()}
+          key={
+            page === "send"
+              ? page + chain
+              : [page, raw, chain, address, chainId].join()
+          }
           page={page}
           raw={raw}
           chain={chain}
@@ -112,7 +116,7 @@ export default function App() {
           chain={chain}
           choose={(id) => {
             choose(id);
-            if (raw) location.hash = "#grab";
+            if (raw && id !== chain) location.hash = "#grab";
           }}
           close={() => show(false)}
         />
@@ -282,11 +286,7 @@ function Create({ s }: { s: AppState }) {
               ? s.open()
               : s.submit({
                   functionName: "createRedEnvelope",
-                  args: [
-                    n,
-                    equal,
-                    BigInt(Math.floor(Date.now() / 1000)) + BigInt(duration),
-                  ],
+                  args: [n, equal, BigInt(duration)],
                   value,
                 })
           }

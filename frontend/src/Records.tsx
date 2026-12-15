@@ -96,7 +96,14 @@ export function Detail({ raw, s }: { raw?: string; s: AppState }) {
           args: [id, BigInt(page) * 10n],
         }),
       ]);
-      return { e, status, mine, records };
+      const block = await s.client.getBlock();
+      return {
+        e,
+        status,
+        mine,
+        records,
+        offset: BigInt(Math.floor(Date.now() / 1000)) - block.timestamp,
+      };
     },
   });
   if (!q.data)
@@ -174,7 +181,7 @@ export function Detail({ raw, s }: { raw?: string; s: AppState }) {
           {!status && (
             <div className="row">
               剩余时间
-              <Countdown end={e.deadline} />
+              <Countdown end={e.deadline + q.data.offset} />
             </div>
           )}
           {status === 3 && <p>已退回 {formatEther(e.refunded)} ETH</p>}
