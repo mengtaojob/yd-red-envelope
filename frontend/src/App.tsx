@@ -55,7 +55,8 @@ export function Share({ id, chain }: { id: bigint; chain: Chain }) {
 export default function App() {
   const [[tab, raw], navigate] = useState(route);
   const [chain, choose] = useState<Chain>(
-    route()[2] === "11155111" || (!route()[2] && !deployment(31337))
+    route()[2] === "11155111" ||
+      (!route()[2] && (!!deployment(11155111) || !deployment(31337)))
       ? 11155111
       : 31337,
   );

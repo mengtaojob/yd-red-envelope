@@ -59,7 +59,10 @@ async function start(provider: EIP1193Provider) {
       "\n交易 " +
       hash +
       "\n区块 " +
-      receipt.blockNumber;
+      receipt.blockNumber +
+      "\n实际手续费 " +
+      formatEther(receipt.gasUsed * receipt.effectiveGasPrice) +
+      " SepoliaETH";
   }
   const previous = deployment(11155111)?.hash || localStorage.getItem(key);
   if (previous) return track(previous as Hash);
@@ -79,9 +82,7 @@ async function start(provider: EIP1193Provider) {
       formatEther(balance) +
       " SepoliaETH\n预计 Gas " +
       gas +
-      " · 按当前 Gas 价格约 " +
-      formatEther(gas * price) +
-      " SepoliaETH\n实际费用以钱包为准\n创建字节码哈希 " +
+      "\n请在钱包核对最高费用，钱包优先费可能远高于节点报价。\n创建字节码哈希 " +
       keccak256(data);
     if (balance < gas * price) throw Error("余额不足");
   }
