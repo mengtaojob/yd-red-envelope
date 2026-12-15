@@ -1,19 +1,55 @@
 import { createConfig, http } from "wagmi";
 import { sepolia, hardhat } from "wagmi/chains";
 import { injected } from "wagmi/connectors";
-import { type Address, type Hash } from "viem";
+import { getConnection } from "wagmi/actions";
+import {
+  custom,
+  fallback,
+  type EIP1193Provider,
+  type Address,
+  type Hash,
+} from "viem";
 const url = "http://127.0.0.1:18545";
 const local = { ...hardhat, rpcUrls: { default: { http: [url] } } };
+// 只借用已授权且当前连接到 Sepolia 的钱包进行公开读取。
+const walletRead = custom(
+  {
+    async request(req: {
+      method: string;
+      params?: unknown[];
+    }): Promise<unknown> {
+      if (
+        !/^eth_(chainId|blockNumber|get[A-Z]|call$|estimateGas$|gasPrice$|feeHistory$|maxPriorityFeePerGas$)/.test(
+          req.method,
+        )
+      )
+        throw Error("仅限链上查询");
+      const { connector, chainId } = getConnection(config);
+      if (!connector || chainId !== 11155111) throw Error("未连接 Sepolia");
+      const provider = (await connector.getProvider()) as EIP1193Provider;
+      if ((await provider.request({ method: "eth_chainId" })) !== "0xaa36a7")
+        throw Error("网络已更改");
+      return (
+        provider as { request: (request: typeof req) => Promise<unknown> }
+      ).request(req);
+    },
+  },
+  { retryCount: 0 },
+);
 export const config = createConfig({
   chains: [local, sepolia],
   multiInjectedProviderDiscovery: true,
   connectors: [injected({ target: "metaMask" })],
   transports: {
     31337: http(url),
-    11155111: http(
-      import.meta.env.VITE_SEPOLIA_RPC_URL ||
-        "https://ethereum-sepolia-rpc.publicnode.com",
-    ),
+    11155111: fallback([
+      walletRead,
+      http(
+        import.meta.env.VITE_SEPOLIA_RPC_URL ||
+          "https://ethereum-sepolia-rpc.publicnode.com",
+      ),
+      http("https://ethereum-sepolia.publicnode.com"),
+    ]),
   },
 });
 export type Chain = 31337 | 11155111;
