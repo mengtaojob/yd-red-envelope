@@ -1,0 +1,372 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1320" height="1850" viewBox="0 0 1320 1850" role="img" aria-label="一灯红包 DApp 架构与链上业务流程">
+<defs><pattern id="dots" patternUnits="userSpaceOnUse" width="12" height="12"><circle cx="3" cy="3" r="2" fill="#202039" opacity=".13"/></pattern></defs>
+<style>text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-weight:700}path,rect,polygon,circle,ellipse{stroke-linejoin:round;stroke-linecap:round}</style>
+<rect x="0" y="0" width="1320" height="1850" rx="0" fill="#f7edd4" stroke="#202039" stroke-width="0"/>
+<rect x="0" y="0" width="1320" height="1850" rx="0" fill="url(#dots)" stroke="#202039" stroke-width="0"/>
+<rect x="45" y="39" width="1240" height="245" rx="10" fill="#202039" stroke="#202039" stroke-width="0"/>
+<rect x="40" y="33" width="1240" height="245" rx="10" fill="#ffcc43" stroke="#202039" stroke-width="5"/>
+<path d="M1002 154L1261.0 154.0L1259.7 165.7Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L1250.5 187.0L1242.0 198.0Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L1219.9 217.3L1204.8 226.8Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L1171.6 242.4L1151.2 249.6Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L1109.6 260.4L1085.5 264.7Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L1038.9 269.8L1013.1 270.9Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L965.1 269.8L939.7 267.6Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L894.4 260.4L871.4 255.0Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L832.4 242.4L813.7 234.3Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L784.1 217.3L771.2 207.1Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L753.5 187.0L747.4 175.6Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L743.0 154.0L744.3 142.3Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L753.5 121.0L762.0 110.0Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L784.1 90.7L799.2 81.2Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L832.4 65.6L852.8 58.4Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L894.4 47.6L918.5 43.3Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L965.1 38.2L990.9 37.1Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L1038.9 38.2L1064.3 40.4Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L1109.6 47.6L1132.6 53.0Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L1171.6 65.6L1190.3 73.7Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L1219.9 90.7L1232.8 100.9Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<path d="M1002 154L1250.5 121.0L1256.6 132.4Z" fill="#ffe892" stroke="#202039" stroke-width="0"/>
+<rect x="54" y="47" width="1212" height="214" rx="0" fill="url(#dots)" stroke="#202039" stroke-width="0"/>
+<rect x="75" y="58" width="380" height="43" rx="21" fill="#202039" stroke="#202039" stroke-width="0"/>
+<text x="265.0" y="88" font-size="22" text-anchor="middle" fill="#fff8e8" >WEB3   /   课程实战     •     2026.12</text>
+<text x="79" y="203" font-size="99" text-anchor="start" fill="#202039" >一灯红包</text>
+<text x="74" y="197" font-size="99" text-anchor="start" fill="#e93729" stroke="#202039" stroke-width="6" paint-order="stroke">一灯红包</text>
+<text x="505" y="189" font-size="50" text-anchor="start" fill="#202039" >DApp 架构图</text>
+<text x="80" y="249" font-size="29" text-anchor="start" fill="#202039" >从一笔钱包签名，到一份链上红包</text>
+<g transform="translate(1010 149) rotate(-12) scale(0.89)">
+<path d="M-75 8Q-128 25 -137 -35M72 9Q117 20 133 -52M-37 86L-47 127H-76M32 87L50 113L78 89" fill="none" stroke="#202039" stroke-width="13"/>
+<g transform="translate(-137 -40) rotate(-35) scale(1)">
+<path d="M-14 13 Q-32 8 -24 -3Q-21 -8 -15 -6Q-29 -24 -15 -25L-4 -15Q-9 -35 3 -31L10 -17Q14 -34 23 -24L22 -3Q25 14 7 19Z" fill="white" stroke="#202039" stroke-width="4"/>
+</g>
+<g transform="translate(137 -55) rotate(23) scale(1)">
+<path d="M-14 13 Q-32 8 -24 -3Q-21 -8 -15 -6Q-29 -24 -15 -25L-4 -15Q-9 -35 3 -31L10 -17Q14 -34 23 -24L22 -3Q25 14 7 19Z" fill="white" stroke="#202039" stroke-width="4"/>
+</g>
+<rect x="-83" y="-105" width="166" height="208" rx="21" fill="#a90d20" stroke="#202039" stroke-width="6"/>
+<rect x="-86" y="-111" width="166" height="207" rx="20" fill="#e93729" stroke="#202039" stroke-width="6"/>
+<path d="M-83 -76Q0 0 77 -76V-94Q76 -109 58 -109H-65Q-82 -109 -83 -90Z" fill="#ff6241" stroke="#202039" stroke-width="4"/>
+<circle cx="-3" cy="-53" r="31" fill="#ffcc43" stroke="#202039" stroke-width="4"/>
+<circle cx="-3" cy="-53" r="24" fill="#ffe886" stroke="#c5811a" stroke-width="2"/>
+<text x="-3" y="-42" font-size="31" text-anchor="middle" fill="#96311b" >开</text>
+<circle cx="-42" cy="10" r="10" fill="#202039" stroke="#202039" stroke-width="0"/>
+<circle cx="-39" cy="6" r="3" fill="white" stroke="#202039" stroke-width="0"/>
+<circle cx="-62" cy="30" r="10" fill="#ff9174" stroke="#202039" stroke-width="0"/>
+<circle cx="36" cy="10" r="10" fill="#202039" stroke="#202039" stroke-width="0"/>
+<circle cx="39" cy="6" r="3" fill="white" stroke="#202039" stroke-width="0"/>
+<circle cx="56" cy="30" r="10" fill="#ff9174" stroke="#202039" stroke-width="0"/>
+<path d="M-24 29 Q-4 34 18 26 Q19 61 -3 62Q-20 60 -24 29" fill="#202039" stroke="#202039" stroke-width="3"/>
+<path d="M-16 52Q-3 39 10 51 Q-2 66 -16 52" fill="#ff8477" stroke="#202039" stroke-width="0"/>
+<path d="M-68 -90L-68 -84M-67 65L-67 76H-54" fill="none" stroke="#ffbd88" stroke-width="6"/>
+</g>
+<g transform="translate(1188 188) rotate(17) scale(0.94)">
+<circle cx="3" cy="5" r="48" fill="#c76413" stroke="#202039" stroke-width="5"/>
+<circle cx="0" cy="0" r="48" fill="#ffcc43" stroke="#202039" stroke-width="5"/>
+<circle cx="0" cy="0" r="39" fill="#ffe280" stroke="#d78322" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(0.64)">
+<path d="M0 -49L-30 1L0 17L30 1Z" fill="#bcc2ff" stroke="#202039" stroke-width="3"/>
+<path d="M0 -47V16L29 1Z" fill="#54519a" stroke="#202039" stroke-width="0"/>
+<path d="M-30 9L0 50L30 9L0 25Z" fill="#817bed" stroke="#202039" stroke-width="3"/>
+<path d="M-27 1L0 -10L27 1L0 15Z" fill="#202039" stroke="#202039" stroke-width="0"/>
+</g>
+</g>
+<g transform="translate(830 90) rotate(-14) scale(0.64)">
+<circle cx="3" cy="5" r="48" fill="#c76413" stroke="#202039" stroke-width="5"/>
+<circle cx="0" cy="0" r="48" fill="#ffcc43" stroke="#202039" stroke-width="5"/>
+<circle cx="0" cy="0" r="39" fill="#ffe280" stroke="#d78322" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(0.64)">
+<path d="M0 -49L-30 1L0 17L30 1Z" fill="#bcc2ff" stroke="#202039" stroke-width="3"/>
+<path d="M0 -47V16L29 1Z" fill="#54519a" stroke="#202039" stroke-width="0"/>
+<path d="M-30 9L0 50L30 9L0 25Z" fill="#817bed" stroke="#202039" stroke-width="3"/>
+<path d="M-27 1L0 -10L27 1L0 15Z" fill="#202039" stroke="#202039" stroke-width="0"/>
+</g>
+</g>
+<path d="M1226.0,79.0 1205.5,84.5 1200.0,105.0 1194.5,84.5 1174.0,79.0 1194.5,73.5 1200.0,53.0 1205.5,73.5Z" fill="#fff8e8" stroke="#202039" stroke-width="3"/>
+<path d="M841.0,221.0 826.0,225.0 822.0,240.0 818.0,225.0 803.0,221.0 818.0,217.0 822.0,202.0 826.0,217.0Z" fill="#fff8e8" stroke="#202039" stroke-width="3"/>
+<path d="M40 310h320l-24 55H40Z" fill="#202039" stroke="#202039" stroke-width="0"/>
+<text x="60" y="349" font-size="31" text-anchor="start" fill="#ffcc43" >01</text>
+<text x="124" y="349" font-size="32" text-anchor="start" fill="#fff8e8" >开发与部署</text>
+<text x="378" y="347" font-size="24" text-anchor="start" fill="#202039" >合约只部署一次，每个红包都有自己的 ID。</text>
+<rect x="45" y="386" width="295" height="225" rx="10" fill="#202039" stroke="#202039" stroke-width="0"/>
+<rect x="40" y="380" width="295" height="225" rx="10" fill="#fffdf4" stroke="#202039" stroke-width="5"/>
+<g transform="translate(188 451) rotate(0) scale(1)">
+<path d="M-42 0L-15 -47H41L15 0Z" fill="#8b90a6" stroke="#202039" stroke-width="4"/>
+<path d="M42 6L15 53H-41L-15 6Z" fill="#62677e" stroke="#202039" stroke-width="4"/>
+<path d="M-15 -47L15 0H-42ZM15 53L-15 6H42Z" fill="#202039" stroke="#202039" stroke-width="0"/>
+</g>
+<text x="188" y="548" font-size="32" text-anchor="middle" fill="#202039" >Solidity</text>
+<text x="188" y="584" font-size="23" text-anchor="middle" fill="#202039" >编写红包合约</text>
+<rect x="360" y="386" width="295" height="225" rx="10" fill="#202039" stroke="#202039" stroke-width="0"/>
+<rect x="355" y="380" width="295" height="225" rx="10" fill="#fffdf4" stroke="#202039" stroke-width="5"/>
+<g transform="translate(503 451) rotate(0) scale(1)">
+<path d="M-60 17Q-60 -42 0 -44Q59 -42 60 17L72 24V37H-72V24Z" fill="#ffcc43" stroke="#202039" stroke-width="5"/>
+<path d="M-13 -19L-17 -48H17L13 -19" fill="#ffcc43" stroke="#202039" stroke-width="4"/>
+<path d="M-58 18H58" fill="none" stroke="#202039" stroke-width="4"/>
+<g transform="translate(0 8) rotate(0) scale(0.48)">
+<path d="M0 -49L-30 1L0 17L30 1Z" fill="#bcc2ff" stroke="#202039" stroke-width="3"/>
+<path d="M0 -47V16L29 1Z" fill="#54519a" stroke="#202039" stroke-width="0"/>
+<path d="M-30 9L0 50L30 9L0 25Z" fill="#817bed" stroke="#202039" stroke-width="3"/>
+<path d="M-27 1L0 -10L27 1L0 15Z" fill="#202039" stroke="#202039" stroke-width="0"/>
+</g>
+</g>
+<text x="503" y="548" font-size="32" text-anchor="middle" fill="#202039" >Hardhat</text>
+<text x="503" y="584" font-size="23" text-anchor="middle" fill="#202039" >编译 · 29 组测试通过</text>
+<rect x="675" y="386" width="295" height="225" rx="10" fill="#202039" stroke="#202039" stroke-width="0"/>
+<rect x="670" y="380" width="295" height="225" rx="10" fill="#fffdf4" stroke="#202039" stroke-width="5"/>
+<g transform="translate(818 451) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="56" fill="#dfdcff" stroke="#202039" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M0 -49L-30 1L0 17L30 1Z" fill="#bcc2ff" stroke="#202039" stroke-width="3"/>
+<path d="M0 -47V16L29 1Z" fill="#54519a" stroke="#202039" stroke-width="0"/>
+<path d="M-30 9L0 50L30 9L0 25Z" fill="#817bed" stroke="#202039" stroke-width="3"/>
+<path d="M-27 1L0 -10L27 1L0 15Z" fill="#202039" stroke="#202039" stroke-width="0"/>
+</g>
+</g>
+<text x="818" y="548" font-size="32" text-anchor="middle" fill="#202039" >Sepolia</text>
+<text x="818" y="584" font-size="23" text-anchor="middle" fill="#202039" >部署到以太坊测试网</text>
+<rect x="990" y="386" width="295" height="225" rx="10" fill="#202039" stroke="#202039" stroke-width="0"/>
+<rect x="985" y="380" width="295" height="225" rx="10" fill="#fffdf4" stroke="#202039" stroke-width="5"/>
+<g transform="translate(1133 451) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="52" fill="#233652" stroke="#202039" stroke-width="4"/>
+<rect x="-36" y="-6" width="13" height="37" rx="5" fill="white" stroke="#202039" stroke-width="0"/>
+<rect x="-14" y="-19" width="13" height="44" rx="5" fill="white" stroke="#202039" stroke-width="0"/>
+<rect x="8" y="-32" width="13" height="51" rx="5" fill="white" stroke="#202039" stroke-width="0"/>
+<path d="M-45 26Q10 26 51 -19Q60 28 10 50Q-21 55 -45 26" fill="white" stroke="#202039" stroke-width="2"/>
+<circle cx="45" cy="28" r="21" fill="#59d2ad" stroke="#202039" stroke-width="3"/>
+<path d="M34 28L42 36L56 19" fill="none" stroke="#202039" stroke-width="4"/>
+</g>
+<text x="1133" y="548" font-size="32" text-anchor="middle" fill="#202039" >Etherscan</text>
+<text x="1133" y="584" font-size="23" text-anchor="middle" fill="#202039" >公开源码 · 完全匹配</text>
+<g transform="translate(321 482) rotate(0) scale(1)">
+<path d="M0 -8H28V-20L48 0L28 20V8H0Z" fill="#ffcc43" stroke="#202039" stroke-width="3"/>
+</g>
+<g transform="translate(636 482) rotate(0) scale(1)">
+<path d="M0 -8H28V-20L48 0L28 20V8H0Z" fill="#ffcc43" stroke="#202039" stroke-width="3"/>
+</g>
+<g transform="translate(951 482) rotate(0) scale(1)">
+<path d="M0 -8H28V-20L48 0L28 20V8H0Z" fill="#ffcc43" stroke="#202039" stroke-width="3"/>
+</g>
+<path d="M40 641h320l-24 55H40Z" fill="#202039" stroke="#202039" stroke-width="0"/>
+<text x="60" y="680" font-size="31" text-anchor="start" fill="#ffcc43" >02</text>
+<text x="124" y="680" font-size="32" text-anchor="start" fill="#fff8e8" >前端与合约</text>
+<text x="378" y="678" font-size="24" text-anchor="start" fill="#202039" >前端用 ABI 编码调用，用合约地址找到 Sepolia 上的实例。</text>
+<rect x="45" y="718" width="1240" height="468" rx="10" fill="#202039" stroke="#202039" stroke-width="0"/>
+<rect x="40" y="712" width="1240" height="468" rx="10" fill="#fffcf1" stroke="#202039" stroke-width="5"/>
+<rect x="48" y="720" width="1224" height="110" rx="0" fill="url(#dots)" stroke="#202039" stroke-width="0"/>
+<g transform="translate(250 883) rotate(0) scale(1)">
+<rect x="-166" y="-115" width="332" height="220" rx="17" fill="#202039" stroke="#202039" stroke-width="4"/>
+<rect x="-154" y="-103" width="308" height="188" rx="9" fill="#dbf7f9" stroke="#202039" stroke-width="0"/>
+<path d="M-40 105L-50 128H50L40 105Z" fill="#838198" stroke="#202039" stroke-width="4"/>
+<path d="M-80 128H80" fill="none" stroke="#202039" stroke-width="9"/>
+<g transform="translate(-94 -46) rotate(0) scale(0.88)">
+<circle cx="0" cy="0" r="9" fill="#159cbc" stroke="#202039" stroke-width="0"/>
+<ellipse rx="45" ry="17" fill="none" stroke="#159cbc" stroke-width="5" transform="rotate(0)"/>
+<ellipse rx="45" ry="17" fill="none" stroke="#159cbc" stroke-width="5" transform="rotate(60)"/>
+<ellipse rx="45" ry="17" fill="none" stroke="#159cbc" stroke-width="5" transform="rotate(120)"/>
+</g>
+<rect x="-32" y="-77" width="62" height="62" rx="5" fill="#2674ba" stroke="#202039" stroke-width="0"/>
+<text x="2" y="-27" font-size="30" text-anchor="middle" fill="white" >TS</text>
+<g transform="translate(93 -46) rotate(0) scale(0.8)">
+<path d="M-43 -30L0 41L43 -30L0 -22Z" fill="#8655ef" stroke="#202039" stroke-width="2"/>
+<path d="M-4 -37L-13 1L-2 -1L-8 26L20 -13L6 -10L16 -43Z" fill="#ffcc43" stroke="#202039" stroke-width="1"/>
+</g>
+<text x="0" y="24" font-size="19" text-anchor="middle" fill="#202039" >React  +  TypeScript  +  Vite</text>
+<rect x="-127" y="40" width="254" height="36" rx="8" fill="#fff8e8" stroke="#202039" stroke-width="2"/>
+<text x="-45" y="66" font-size="21" text-anchor="middle" fill="#202039" >wagmi</text>
+<text x="62" y="66" font-size="21" text-anchor="middle" fill="#202039" >viem</text>
+<path d="M-111 49V55M-101 49V55M-116 55H-96Q-96 65 -106 65Q-116 65 -116 55M-106 65V70" fill="none" stroke="#202039" stroke-width="3"/>
+<path d="M11 51L4 59L11 66M22 51L29 59L22 66M19 49L14 68" fill="none" stroke="#23628a" stroke-width="3"/>
+</g>
+<text x="250" y="1066" font-size="32" text-anchor="middle" fill="#202039" >网页界面</text>
+<text x="250" y="1107" font-size="22" text-anchor="middle" fill="#202039" >连接钱包 · 输入金额</text>
+<text x="250" y="1140" font-size="22" text-anchor="middle" fill="#202039" >查看进度和领取记录</text>
+<g transform="translate(1066 870) rotate(0) scale(1)">
+<rect x="-143" y="-95" width="286" height="204" rx="17" fill="#7871b7" stroke="#202039" stroke-width="6"/>
+<rect x="-143" y="-95" width="266" height="204" rx="17" fill="#aca4ef" stroke="#202039" stroke-width="5"/>
+<rect x="-120" y="-71" width="218" height="157" rx="11" fill="#dcd9ff" stroke="#202039" stroke-width="5"/>
+<rect x="-149" y="-46" width="34" height="27" rx="6" fill="#ffcc43" stroke="#202039" stroke-width="4"/>
+<rect x="-149" y="37" width="34" height="27" rx="6" fill="#ffcc43" stroke="#202039" stroke-width="4"/>
+<circle cx="-12" cy="6" r="64" fill="#837cce" stroke="#202039" stroke-width="5"/>
+<circle cx="-12" cy="6" r="49" fill="#fff8e8" stroke="#202039" stroke-width="4"/>
+<g transform="translate(-12 6) rotate(0) scale(0.78)">
+<path d="M0 -49L-30 1L0 17L30 1Z" fill="#bcc2ff" stroke="#202039" stroke-width="3"/>
+<path d="M0 -47V16L29 1Z" fill="#54519a" stroke="#202039" stroke-width="0"/>
+<path d="M-30 9L0 50L30 9L0 25Z" fill="#817bed" stroke="#202039" stroke-width="3"/>
+<path d="M-27 1L0 -10L27 1L0 15Z" fill="#202039" stroke="#202039" stroke-width="0"/>
+</g>
+<rect x="66" y="-20" width="14" height="48" rx="6" fill="#202039" stroke="#202039" stroke-width="0"/>
+<path d="M156.0,-78.0 126.6,-69.4 118.0,-40.0 109.4,-69.4 80.0,-78.0 109.4,-86.6 118.0,-116.0 126.6,-86.6Z" fill="#ffcc43" stroke="#202039" stroke-width="3"/>
+</g>
+<text x="1066" y="1034" font-size="32" text-anchor="middle" fill="#202039" >YdRedEnvelope</text>
+<text x="1066" y="1074" font-size="22" text-anchor="middle" fill="#202039" >按 ID 隔离余额与领取记录</text>
+<path d="M953 1096L973 1103V1122Q970 1139 953 1145Q935 1139 933 1122V1103Z" fill="#5aa2f1" stroke="#202039" stroke-width="3"/>
+<path d="M943 1118L951 1127L964 1111" fill="none" stroke="white" stroke-width="4"/>
+<text x="1083" y="1129" font-size="23" text-anchor="middle" fill="#202039" >OpenZeppelin</text>
+<text x="661" y="765" font-size="26" text-anchor="middle" fill="#e93729" >写入交易</text>
+<g transform="translate(659 835) rotate(0) scale(0.78)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<g transform="scale(1,1)">
+<path d="M0 -35L32 -35L78 -65L69 -11L55 4L68 43L34 65L0 59Z" fill="#ef7f20" stroke="#202039" stroke-width="4"/>
+<path d="M75 -61L29 -28L57 -5L67 -13Z" fill="#73341f" stroke="#202039" stroke-width="0"/>
+<path d="M0 -35L31 -30L12 18L0 37Z" fill="#ff9c42" stroke="#202039" stroke-width="0"/>
+<path d="M3 42L15 14L48 17L30 41L34 59Z" fill="#ffdcba" stroke="#202039" stroke-width="2"/>
+<path d="M14 17L38 20L12 27Z" fill="#202039" stroke="#202039" stroke-width="1"/>
+<path d="M36 62L64 42L32 39Z" fill="#d65212" stroke="#202039" stroke-width="0"/>
+</g>
+</g>
+<g transform="translate(0 0) rotate(0) scale(1)">
+<g transform="scale(-1,1)">
+<path d="M0 -35L32 -35L78 -65L69 -11L55 4L68 43L34 65L0 59Z" fill="#ef7f20" stroke="#202039" stroke-width="4"/>
+<path d="M75 -61L29 -28L57 -5L67 -13Z" fill="#73341f" stroke="#202039" stroke-width="0"/>
+<path d="M0 -35L31 -30L12 18L0 37Z" fill="#ff9c42" stroke="#202039" stroke-width="0"/>
+<path d="M3 42L15 14L48 17L30 41L34 59Z" fill="#ffdcba" stroke="#202039" stroke-width="2"/>
+<path d="M14 17L38 20L12 27Z" fill="#202039" stroke="#202039" stroke-width="1"/>
+<path d="M36 62L64 42L32 39Z" fill="#d65212" stroke="#202039" stroke-width="0"/>
+</g>
+</g>
+<path d="M-16 37L0 33L16 37L0 51Z" fill="#202039" stroke="#202039" stroke-width="2"/>
+</g>
+<g transform="translate(448 837) rotate(0) scale(1)">
+<path d="M0 -8H104V-20L124 0L104 20V8H0Z" fill="#e93729" stroke="#202039" stroke-width="3"/>
+</g>
+<g transform="translate(751 837) rotate(0) scale(1)">
+<path d="M0 -8H104V-20L124 0L104 20V8H0Z" fill="#e93729" stroke="#202039" stroke-width="3"/>
+</g>
+<text x="661" y="923" font-size="24" text-anchor="middle" fill="#202039" >MetaMask 签名并广播</text>
+<rect x="443" y="948" width="432" height="80" rx="14" fill="#c6f1f6" stroke="#202039" stroke-width="3"/>
+<text x="659" y="981" font-size="24" text-anchor="middle" fill="#23628a" >RPC 查询 · 无需签名</text>
+<path d="M470 1005H848M485 993L470 1005L485 1017M832 993L848 1005L832 1017" fill="none" stroke="#23628a" stroke-width="5"/>
+<text x="659" y="1084" font-size="21" text-anchor="middle" fill="#202039" >交易确认后</text>
+<g transform="translate(877 1113) rotate(0) scale(-1)">
+<path d="M0 -8H416V-20L436 0L416 20V8H0Z" fill="#ffcc43" stroke="#202039" stroke-width="3"/>
+</g>
+<text x="659" y="1161" font-size="24" text-anchor="middle" fill="#202039" >解析回执中的事件，刷新界面</text>
+<path d="M40 1218h320l-24 55H40Z" fill="#202039" stroke="#202039" stroke-width="0"/>
+<text x="60" y="1257" font-size="31" text-anchor="start" fill="#ffcc43" >03</text>
+<text x="124" y="1257" font-size="32" text-anchor="start" fill="#fff8e8" >红包的一生</text>
+<text x="378" y="1255" font-size="24" text-anchor="start" fill="#202039" >发包时充值。领取和退款都由合约检查条件，再转出 ETH。</text>
+<rect x="45" y="1296" width="400" height="325" rx="10" fill="#202039" stroke="#202039" stroke-width="0"/>
+<rect x="40" y="1290" width="400" height="325" rx="10" fill="#fffdf4" stroke="#202039" stroke-width="5"/>
+<g transform="translate(240 1391) rotate(0) scale(1)">
+<rect x="-196" y="-97" width="392" height="174" rx="6" fill="#ffcc43" stroke="#202039" stroke-width="0"/>
+<rect x="-196" y="-97" width="392" height="174" rx="0" fill="url(#dots)" stroke="#202039" stroke-width="0"/>
+<path d="M-198 78H198" fill="none" stroke="#202039" stroke-width="4"/>
+<g transform="translate(0 0) rotate(-6) scale(0.87)">
+<path d="M-104 -20L-8 -83L104 -20V73H-104Z" fill="#b82227" stroke="#202039" stroke-width="5"/>
+<g transform="translate(8 -41) rotate(14) scale(0.81)">
+<circle cx="3" cy="5" r="48" fill="#c76413" stroke="#202039" stroke-width="5"/>
+<circle cx="0" cy="0" r="48" fill="#ffcc43" stroke="#202039" stroke-width="5"/>
+<circle cx="0" cy="0" r="39" fill="#ffe280" stroke="#d78322" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(0.64)">
+<path d="M0 -49L-30 1L0 17L30 1Z" fill="#bcc2ff" stroke="#202039" stroke-width="3"/>
+<path d="M0 -47V16L29 1Z" fill="#54519a" stroke="#202039" stroke-width="0"/>
+<path d="M-30 9L0 50L30 9L0 25Z" fill="#817bed" stroke="#202039" stroke-width="3"/>
+<path d="M-27 1L0 -10L27 1L0 15Z" fill="#202039" stroke="#202039" stroke-width="0"/>
+</g>
+</g>
+<path d="M-104 -20L0 20L104 -20V73H-104Z" fill="#e93729" stroke="#202039" stroke-width="5"/>
+<circle cx="0" cy="23" r="27" fill="#ffcc43" stroke="#202039" stroke-width="3"/>
+<text x="0" y="32" font-size="25" text-anchor="middle" fill="#202039" >灯</text>
+</g>
+<path d="M138.0,-28.0 122.2,-23.8 118.0,-8.0 113.8,-23.8 98.0,-28.0 113.8,-32.2 118.0,-48.0 122.2,-32.2Z" fill="#fff8e8" stroke="#202039" stroke-width="3"/>
+<g transform="translate(-149 -57) rotate(-10) scale(1)">
+<rect x="-35" y="-24" width="70" height="46" rx="5" fill="#202039" stroke="#202039" stroke-width="0"/>
+<text x="0" y="10" font-size="27" text-anchor="middle" fill="#fff8e8" >01</text>
+</g>
+</g>
+<text x="240" y="1511" font-size="30" text-anchor="middle" fill="#202039" >发红包</text>
+<text x="240" y="1543" font-size="24" text-anchor="middle" fill="#e93729" >createRedEnvelope</text>
+<text x="240" y="1574" font-size="21" text-anchor="middle" fill="#202039" >设置份数、类型和截止时间</text>
+<text x="240" y="1601" font-size="21" text-anchor="middle" fill="#202039" >随交易转入 ETH，生成 ID</text>
+<rect x="465" y="1296" width="400" height="325" rx="10" fill="#202039" stroke="#202039" stroke-width="0"/>
+<rect x="460" y="1290" width="400" height="325" rx="10" fill="#fffdf4" stroke="#202039" stroke-width="5"/>
+<g transform="translate(660 1391) rotate(0) scale(1)">
+<rect x="-196" y="-97" width="392" height="174" rx="6" fill="#88dbe7" stroke="#202039" stroke-width="0"/>
+<rect x="-196" y="-97" width="392" height="174" rx="0" fill="url(#dots)" stroke="#202039" stroke-width="0"/>
+<path d="M-198 78H198" fill="none" stroke="#202039" stroke-width="4"/>
+<path d="M92.0,-8.0 64.7,7.0 81.9,32.9 50.8,33.4 54.0,64.4 26.2,50.4 14.6,79.4 -3.5,54.0 -27.2,74.3 -31.5,43.4 -61.9,50.4 -51.3,21.0 -81.4,13.1 -58.5,-8.0 -81.4,-29.1 -51.3,-37.0 -61.9,-66.4 -31.5,-59.4 -27.2,-90.3 -3.5,-70.0 14.6,-95.4 26.2,-66.4 54.0,-80.4 50.8,-49.4 81.9,-48.9 64.7,-23.0Z" fill="#fff8e8" stroke="#202039" stroke-width="3"/>
+<g transform="translate(6 -11) rotate(10) scale(0.59)">
+<path d="M-75 8Q-128 25 -137 -35M72 9Q117 20 133 -52M-37 86L-47 127H-76M32 87L50 113L78 89" fill="none" stroke="#202039" stroke-width="13"/>
+<g transform="translate(-137 -40) rotate(-35) scale(1)">
+<path d="M-14 13 Q-32 8 -24 -3Q-21 -8 -15 -6Q-29 -24 -15 -25L-4 -15Q-9 -35 3 -31L10 -17Q14 -34 23 -24L22 -3Q25 14 7 19Z" fill="white" stroke="#202039" stroke-width="4"/>
+</g>
+<g transform="translate(137 -55) rotate(23) scale(1)">
+<path d="M-14 13 Q-32 8 -24 -3Q-21 -8 -15 -6Q-29 -24 -15 -25L-4 -15Q-9 -35 3 -31L10 -17Q14 -34 23 -24L22 -3Q25 14 7 19Z" fill="white" stroke="#202039" stroke-width="4"/>
+</g>
+<rect x="-83" y="-105" width="166" height="208" rx="21" fill="#a90d20" stroke="#202039" stroke-width="6"/>
+<rect x="-86" y="-111" width="166" height="207" rx="20" fill="#e93729" stroke="#202039" stroke-width="6"/>
+<path d="M-83 -76Q0 0 77 -76V-94Q76 -109 58 -109H-65Q-82 -109 -83 -90Z" fill="#ff6241" stroke="#202039" stroke-width="4"/>
+<circle cx="-3" cy="-53" r="31" fill="#ffcc43" stroke="#202039" stroke-width="4"/>
+<circle cx="-3" cy="-53" r="24" fill="#ffe886" stroke="#c5811a" stroke-width="2"/>
+<text x="-3" y="-42" font-size="31" text-anchor="middle" fill="#96311b" >开</text>
+<circle cx="-42" cy="10" r="10" fill="#202039" stroke="#202039" stroke-width="0"/>
+<circle cx="-39" cy="6" r="3" fill="white" stroke="#202039" stroke-width="0"/>
+<circle cx="-62" cy="30" r="10" fill="#ff9174" stroke="#202039" stroke-width="0"/>
+<circle cx="36" cy="10" r="10" fill="#202039" stroke="#202039" stroke-width="0"/>
+<circle cx="39" cy="6" r="3" fill="white" stroke="#202039" stroke-width="0"/>
+<circle cx="56" cy="30" r="10" fill="#ff9174" stroke="#202039" stroke-width="0"/>
+<path d="M-24 29 Q-4 34 18 26 Q19 61 -3 62Q-20 60 -24 29" fill="#202039" stroke="#202039" stroke-width="3"/>
+<path d="M-16 52Q-3 39 10 51 Q-2 66 -16 52" fill="#ff8477" stroke="#202039" stroke-width="0"/>
+<path d="M-68 -90L-68 -84M-67 65L-67 76H-54" fill="none" stroke="#ffbd88" stroke-width="6"/>
+</g>
+<g transform="translate(112 6) rotate(21) scale(0.53)">
+<circle cx="3" cy="5" r="48" fill="#c76413" stroke="#202039" stroke-width="5"/>
+<circle cx="0" cy="0" r="48" fill="#ffcc43" stroke="#202039" stroke-width="5"/>
+<circle cx="0" cy="0" r="39" fill="#ffe280" stroke="#d78322" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(0.64)">
+<path d="M0 -49L-30 1L0 17L30 1Z" fill="#bcc2ff" stroke="#202039" stroke-width="3"/>
+<path d="M0 -47V16L29 1Z" fill="#54519a" stroke="#202039" stroke-width="0"/>
+<path d="M-30 9L0 50L30 9L0 25Z" fill="#817bed" stroke="#202039" stroke-width="3"/>
+<path d="M-27 1L0 -10L27 1L0 15Z" fill="#202039" stroke="#202039" stroke-width="0"/>
+</g>
+</g>
+<path d="M-86.0,-20.0 -104.7,-14.7 -110.0,4.0 -115.3,-14.7 -134.0,-20.0 -115.3,-25.3 -110.0,-44.0 -104.7,-25.3Z" fill="#ffcc43" stroke="#202039" stroke-width="3"/>
+<g transform="translate(-149 -57) rotate(-10) scale(1)">
+<rect x="-35" y="-24" width="70" height="46" rx="5" fill="#202039" stroke="#202039" stroke-width="0"/>
+<text x="0" y="10" font-size="27" text-anchor="middle" fill="#fff8e8" >02</text>
+</g>
+</g>
+<text x="660" y="1511" font-size="30" text-anchor="middle" fill="#202039" >抢红包</text>
+<text x="660" y="1543" font-size="24" text-anchor="middle" fill="#e93729" >grab</text>
+<text x="660" y="1574" font-size="21" text-anchor="middle" fill="#202039" >等额或拼手气，每个地址限领一次</text>
+<text x="660" y="1601" font-size="21" text-anchor="middle" fill="#202039" >最后一份拿走全部余款</text>
+<rect x="885" y="1296" width="400" height="325" rx="10" fill="#202039" stroke="#202039" stroke-width="0"/>
+<rect x="880" y="1290" width="400" height="325" rx="10" fill="#fffdf4" stroke="#202039" stroke-width="5"/>
+<g transform="translate(1080 1391) rotate(0) scale(1)">
+<rect x="-196" y="-97" width="392" height="174" rx="6" fill="#ffac8a" stroke="#202039" stroke-width="0"/>
+<rect x="-196" y="-97" width="392" height="174" rx="0" fill="url(#dots)" stroke="#202039" stroke-width="0"/>
+<path d="M-198 78H198" fill="none" stroke="#202039" stroke-width="4"/>
+<circle cx="-11" cy="-12" r="64" fill="#202039" stroke="#202039" stroke-width="4"/>
+<circle cx="-11" cy="-12" r="57" fill="#fff8e8" stroke="#202039" stroke-width="3"/>
+<path d="M-11 -53V-12L14 5" fill="none" stroke="#202039" stroke-width="7"/>
+<circle cx="-11" cy="-12" r="6" fill="#e93729" stroke="#202039" stroke-width="0"/>
+<path d="M44 -52Q116 -45 96 17L116 18L77 53L60 4L78 12Q92 -24 44 -52Z" fill="#ffcc43" stroke="#202039" stroke-width="4"/>
+<g transform="translate(-72 31) rotate(-19) scale(0.63)">
+<circle cx="3" cy="5" r="48" fill="#c76413" stroke="#202039" stroke-width="5"/>
+<circle cx="0" cy="0" r="48" fill="#ffcc43" stroke="#202039" stroke-width="5"/>
+<circle cx="0" cy="0" r="39" fill="#ffe280" stroke="#d78322" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(0.64)">
+<path d="M0 -49L-30 1L0 17L30 1Z" fill="#bcc2ff" stroke="#202039" stroke-width="3"/>
+<path d="M0 -47V16L29 1Z" fill="#54519a" stroke="#202039" stroke-width="0"/>
+<path d="M-30 9L0 50L30 9L0 25Z" fill="#817bed" stroke="#202039" stroke-width="3"/>
+<path d="M-27 1L0 -10L27 1L0 15Z" fill="#202039" stroke="#202039" stroke-width="0"/>
+</g>
+</g>
+<g transform="translate(-149 -57) rotate(-10) scale(1)">
+<rect x="-35" y="-24" width="70" height="46" rx="5" fill="#202039" stroke="#202039" stroke-width="0"/>
+<text x="0" y="10" font-size="27" text-anchor="middle" fill="#fff8e8" >03</text>
+</g>
+</g>
+<text x="1080" y="1511" font-size="30" text-anchor="middle" fill="#202039" >过期退款</text>
+<text x="1080" y="1543" font-size="24" text-anchor="middle" fill="#e93729" >refundExpired</text>
+<text x="1080" y="1574" font-size="21" text-anchor="middle" fill="#202039" >到期后仅创建者可操作</text>
+<text x="1080" y="1601" font-size="21" text-anchor="middle" fill="#202039" >退回未领余额，防止重复退款</text>
+<path d="M471.0,1386.0 456.7,1392.7 450.0,1407.0 443.3,1392.7 429.0,1386.0 443.3,1379.3 450.0,1365.0 456.7,1379.3Z" fill="#fff8e8" stroke="#202039" stroke-width="3"/>
+<path d="M891.0,1386.0 876.7,1392.7 870.0,1407.0 863.3,1392.7 849.0,1386.0 863.3,1379.3 870.0,1365.0 876.7,1379.3Z" fill="#fff8e8" stroke="#202039" stroke-width="3"/>
+<rect x="45" y="1649" width="1240" height="120" rx="10" fill="#202039" stroke="#202039" stroke-width="0"/>
+<rect x="40" y="1643" width="1240" height="120" rx="10" fill="#202039" stroke="#202039" stroke-width="5"/>
+<text x="70" y="1691" font-size="31" text-anchor="start" fill="#ffcc43" >Sepolia 实测  /  红包 #1</text>
+<text x="70" y="1731" font-size="23" text-anchor="start" fill="#fff8e8" >首次领取后 · 共 2 份 · 已领 1 份</text>
+<text x="850" y="1691" font-size="29" text-anchor="middle" fill="#fff8e8" >0.001 ETH  =  已领取  +  剩余金额</text>
+<text x="850" y="1732" font-size="24" text-anchor="middle" fill="#ffcc43" >0.000994917350510302  +  0.000005082649489698</text>
+<text x="660" y="1816" font-size="21" text-anchor="middle" fill="#202039" >安全提示    独立记账 · 防重入 · 转账失败回滚     /     拼手气采用可预测、可操纵的伪随机数，仅供测试网学习。</text>
+</svg>
