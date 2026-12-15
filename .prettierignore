@@ -1,0 +1,6 @@
+pnpm-lock.yaml
+**/abi/
+**/types/
+**/artifacts/
+**/cache/
+**/dist/

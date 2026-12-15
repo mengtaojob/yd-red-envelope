@@ -1,0 +1,14 @@
+node_modules/
+.env*
+!.env.example
+*.local
+*.log
+*.key
+*.pem
+.DS_Store
+dist/
+cache/
+artifacts/
+coverage/
+contracts/types/
+frontend/src/config/31337.json
