@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>一灯红包 · Sepolia 部署</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+    <main class="panel narrow">
+      <strong>一灯红包 · Ethereum Sepolia</strong>
+      <h1>部署 YdRedEnvelope</h1>
+      <p>仅限链 ID 11155111 · 无构造参数 · 转入 0 ETH</p>
+      <p id="report" class="whitespace-pre-wrap break-all">
+        正在检查 MetaMask…
+      </p>
+      <button id="deploy" class="primary" disabled>
+        在 MetaMask 中核对部署交易
+      </button>
+      <p id="status" class="whitespace-pre-wrap break-all" role="status"></p>
+      <a id="tx" target="_blank" rel="noopener noreferrer"></a>
+    </main>
+    <script type="module" src="/src/deploy.ts"></script>
+  </body>
+</html>
