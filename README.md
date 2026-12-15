@@ -2,12 +2,12 @@
 
 2026 年 12 月 12 日 Web3 作业。一个无需管理员的 Solidity 合约管理多组 ETH 红包。React 应用直接读写链上状态，无数据库、无托管后台。**仅供本地和 Ethereum Sepolia 学习，禁止投入真实资产。** 拼手气伪随机可预测、可操纵。
 
-本地已通过 29 组自动化测试、三账户脚本和 Chrome 两账户界面联调。浏览器测试使用注入的 Hardhat 测试账户。真实 MetaMask、Keplr 和 Sepolia 验收仍待完成。详见 [验收清单](docs/作业验收清单.md)。
+本地已通过 29 组自动化测试、三账户脚本和 Chrome 两账户界面联调。浏览器测试使用注入的 Hardhat 测试账户。已通过 Chrome MetaMask 部署到 Sepolia，完成源码验证和前端只读查询。测试网业务交易及 Keplr 仍待验收。详见 [验收清单](docs/作业验收清单.md)。
 
 | 网络 | Chain ID | 部署信息 |
 |---|---|---|
 | Hardhat | 31337 | 本次首次部署 `0x5FbDB2315678afecb367f032d93F642f64180aa3`，区块 1 |
-| Ethereum Sepolia | 11155111 | 待用户确认后部署和验证，届时在 [Sepolia Etherscan](https://sepolia.etherscan.io/) 查看 |
+| Ethereum Sepolia | 11155111 | [0x3B617fe1A156459642652cfDf7ACdDDA1B58C7f4](https://sepolia.etherscan.io/address/0x3B617fe1A156459642652cfDf7ACdDDA1B58C7f4#code) · 已验证，完全匹配 |
 
 本地部署交易 `0xdd9d40d0dee8be51d6d572bba48325288771b03d9aa24be4d37333753c398a55`。本地链重启会清空数据，实际地址以部署脚本写入的 JSON 为准。
 
@@ -85,7 +85,11 @@ pnpm dev
 
 ## Sepolia 和开源
 
-先按 [部署与验证指南](docs/部署与验证指南.md) 在本地配置加密 keystore、准备测试币。**只有本人确认环境就绪后才执行** `pnpm -C contracts sepolia`。验证使用 `pnpm -C contracts exec hardhat verify etherscan --network sepolia --build-profile default 合约地址`，无构造参数。检查浏览器源码和参数，再构建前端并按上述流程在 Sepolia 复测。任何 VITE_ 参数均视为公开信息。
+当前默认连接 Sepolia。本地测试请在应用网络菜单中选择 Hardhat 本地。
+
+[部署交易 0xee8174f6800e0867bdeeddc4defd45d48a024c2a9b87bf10d708aae4091f7c78](https://sepolia.etherscan.io/tx/0xee8174f6800e0867bdeeddc4defd45d48a024c2a9b87bf10d708aae4091f7c78) 位于区块 12342651，转入 0 ETH，实际手续费 0.010128894430751232 SepoliaETH。本次使用本地 deploy.html 和 MetaMask 签名，通过 Etherscan 网页上传 Hardhat 标准 JSON 输入完成验证。无需重复部署。
+
+如需独立部署新实例，先按 [部署与验证指南](docs/部署与验证指南.md) 在本地配置加密 keystore、准备测试币。**只有本人确认环境就绪后才执行** `pnpm -C contracts sepolia`。验证使用 `pnpm -C contracts exec hardhat verify etherscan --network sepolia --build-profile default 合约地址`，无构造参数。检查浏览器源码和参数，再构建前端并按上述流程在 Sepolia 复测。任何 VITE_ 参数均视为公开信息。
 
 ## 常见问题
 
