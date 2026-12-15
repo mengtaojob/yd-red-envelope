@@ -31,8 +31,11 @@ let hash:Hash|undefined
 let confirmed=false
 try{
 const params={...contract,...action,account,chainId:chain}
-await client.simulateContract(params)
-hash=await writeContract(config,params)
+switch(params.functionName){
+case "createRedEnvelope":await client.simulateContract(params);hash=await writeContract(config,params);break;
+case "grab":await client.simulateContract(params);hash=await writeContract(config,params);break;
+case "refundExpired":await client.simulateContract(params);hash=await writeContract(config,params);break;
+}
 set({text:'等待区块确认…',hash})
 const receipt=await client.waitForTransactionReceipt({hash,onReplaced:r=>{hash=r.transaction.hash}})
 if(receipt.status!=='success'){set({text:'交易执行失败，状态已回滚',hash});return}
