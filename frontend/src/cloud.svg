@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" fill="none" stroke="#ffce77">
+<defs>
+<path id="cloud" d="M0 30h74c23 0 22-22 8-22-9 0-13 12-5 12h21c29 0 24-35 3-32-4-24-38-19-38 2C48-19 30-5 36 10H9m12 10h40c12 0 12-12 4-12H52c-11 0-7-14 1-11m20-8c1-10 18-10 18 1M54 40h57"/>
+<pattern id="sea" width="56" height="28" patternUnits="userSpaceOnUse"><path d="M0 28a28 28 0 0 1 56 0M5 28a23 23 0 0 1 46 0M10 28a18 18 0 0 1 36 0M15 28a13 13 0 0 1 26 0M20 28a8 8 0 0 1 16 0"/></pattern></defs>
+<g opacity=".55"><use href="#cloud" transform="translate(-46 200) scale(1.1)"/><use href="#cloud" transform="translate(399 160) scale(-1 1)"/><use href="#cloud" transform="translate(280 361)"/><use href="#cloud" transform="translate(-55 338) scale(1.2)"/></g>
+<path d="M0 378Q130 463 225 410T390 400V480H0Z" fill="url(#sea)" opacity=".22"/>
+<g fill="#ffe09c" stroke="none"><path id="star" d="M62 283q1 9 7 10-6 1-7 10-1-9-7-10 6-1 7-10"/><use href="#star" x="210" y="-65"/><use href="#star" x="183" y="80"/><circle cx="80" cy="258" r="2"/><circle cx="294" cy="245" r="2"/><circle cx="120" cy="373" r="2"/></g></svg>
