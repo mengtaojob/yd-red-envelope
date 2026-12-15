@@ -1,1 +1,20 @@
-{"name":"yd-contracts","private":true,"type":"module","scripts":{"compile":"hardhat build && node scripts/abi.mjs","test":"hardhat test","node":"hardhat node","local":"hardhat run scripts/deploy.ts --network localhost","sepolia":"hardhat run scripts/deploy.ts --network sepolia","smoke":"hardhat run scripts/smoke.ts --network localhost"},"devDependencies":{"hardhat":"^3.8.0","@nomicfoundation/hardhat-toolbox-viem":"^5.0.7","@openzeppelin/contracts":"5.0.2","viem":"^2.47.6","solc":"0.8.21"}}
+{
+  "name": "yd-contracts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat build && node scripts/abi.mjs",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "local": "hardhat run scripts/deploy.ts --network localhost",
+    "sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "smoke": "hardhat run scripts/smoke.ts --network localhost"
+  },
+  "devDependencies": {
+    "hardhat": "^3.8.0",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.7",
+    "@openzeppelin/contracts": "5.0.2",
+    "viem": "^2.47.6",
+    "solc": "0.8.21"
+  }
+}
