@@ -2,7 +2,7 @@
 
 2026 年 12 月 12 日 Web3 作业。一个无需管理员的 Solidity 合约管理多组 ETH 红包。React 应用直接读写链上状态，无数据库、无托管后台。**仅供本地和 Ethereum Sepolia 学习，禁止投入真实资产。** 拼手气伪随机可预测、可操纵。
 
-本地已通过 29 组自动化测试、三账户脚本和 Chrome 两账户界面联调。浏览器测试使用注入的 Hardhat 测试账户。已通过 Chrome MetaMask 部署到 Sepolia，完成源码验证和前端只读查询。测试网业务交易及 Keplr 仍待验收。详见 [验收清单](docs/作业验收清单.md)。
+本地已通过 29 组自动化测试、三账户脚本和 Chrome 两账户界面联调。浏览器测试使用注入的 Hardhat 测试账户。已通过 Chrome MetaMask 部署到 Sepolia，完成源码验证，并通过前端实际发送和领取拼手气红包。详见 [验收清单](docs/作业验收清单.md)。
 
 | 网络 | Chain ID | 部署信息 |
 |---|---|---|
@@ -10,6 +10,10 @@
 | Ethereum Sepolia | 11155111 | [0x3B617fe1A156459642652cfDf7ACdDDA1B58C7f4](https://sepolia.etherscan.io/address/0x3B617fe1A156459642652cfDf7ACdDDA1B58C7f4#code) · 已验证，完全匹配 |
 
 本地部署交易 `0xdd9d40d0dee8be51d6d572bba48325288771b03d9aa24be4d37333753c398a55`。本地链重启会清空数据，实际地址以部署脚本写入的 JSON 为准。
+
+## Sepolia 作业实测
+
+2026 年 12 月 15 日，同一 MetaMask 账户[创建红包 #1](https://sepolia.etherscan.io/tx/0xa90c267804614b2d523298d9e63afda8eb68b290538209f33d7764c936d2077f)（拼手气、2 份、1 小时），并[领取第一份](https://sepolia.etherscan.io/tx/0x1d58e8df8337762aeecc59c844819c441728fb42edf0772250d5a73d4cb30714)。领取后页面显示 1/2，当前账户不可重复领取。已领 0.000994917350510302 ETH 加当时剩余 0.000005082649489698 ETH，正好等于 0.001 ETH。Gas 由钱包另付。
 
 ## 项目和版本
 
